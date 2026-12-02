@@ -89,3 +89,5 @@ li{margin:0 0 var(--s1)}
 .np{-webkit-hyphens:none;hyphens:none}
 @media (max-width:419px){p,li{text-align:left}}
 p,li{text-wrap:pretty}
+/* v2 · 02/12/2026 · página /jugar/: «Muy pronto» hasta publicar; después, botón de descarga */
+.ficha-tx.centro,.ficha-tx.centro p{text-align:center;-webkit-hyphens:none;hyphens:none;text-wrap:balance}.ya{display:none}html.publicado .ya{display:block}html.publicado .pronto{display:none}
