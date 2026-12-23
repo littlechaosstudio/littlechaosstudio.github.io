@@ -61,6 +61,7 @@ li{margin:0 0 var(--s1)}
 .etiqueta{display:inline-block;font-size:14px;font-weight:600;line-height:1;padding:6px 10px;border-radius:999px;background:#fdecc4;color:var(--marron);margin-top:var(--s1);white-space:nowrap}
 .enlaces{list-style:none;padding:0;margin:var(--s4) 0 0;display:flex;flex-wrap:wrap;gap:var(--s2)}
 .enlaces li{margin:0}
+.enlaces li.principal{flex-basis:100%}
 .boton{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s4);border-radius:999px;background:var(--rojo);color:#fff;font-weight:600;text-decoration:none;white-space:nowrap}
 .boton:hover{background:var(--rojo-osc);color:#fff}
 .boton.sec{background:transparent;color:var(--rojo);border:2px solid var(--rojo)}
