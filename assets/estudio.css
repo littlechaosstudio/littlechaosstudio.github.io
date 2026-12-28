@@ -1,0 +1,7 @@
+/* Little Chaos Studio · bloque del estudio en la portada de littlechaosstudio.github.io · v1 · 28/12/2026 */
+.estudio{max-width:var(--ancho);margin:0 auto;padding:var(--s6) var(--s4) var(--s5);text-align:center}
+.estudio h2{margin:0 0 var(--s2);font-size:26px}
+.estudio p{text-align:center;-webkit-hyphens:none;hyphens:none;text-wrap:balance}
+.estudio .lema{color:var(--suave);font-size:18px;margin:0 0 var(--s4)}
+.estudio .enlaces{justify-content:center}
+@media (max-width:559px){.estudio .enlaces{flex-direction:column;align-items:center}.estudio .enlaces .boton{width:220px;justify-content:center}}

@@ -1,0 +1,32 @@
+/* Chicken Fuss · portada de chickenfuss.com, /googleplay y /jugar · v3 · 28/12/2026 (v2 · 27/12/2026: texto con aspecto de logotipo del juego, opción A)
+   Escena naranja con rayos y el póster de los personajes (gallo, gallinas y zorro). Primero el móvil. */
+.portada main{max-width:none;margin:0;padding:0}
+.escena{position:relative;overflow:hidden;background:radial-gradient(ellipse 120% 90% at 50% 34%,#ffe27a 0%,#ffbe3a 26%,#f4891f 55%,#c9531a 82%,#9c3a12 100%)}
+.escena::before{content:"";position:absolute;inset:-50%;background:repeating-conic-gradient(from 0deg at 50% 42%,rgba(255,244,196,.15) 0deg 5deg,rgba(255,244,196,0) 5deg 15deg);pointer-events:none}
+.escena-in{position:relative;max-width:1080px;margin:0 auto;padding:var(--s5) var(--s4) var(--s7);display:flex;flex-direction:column;align-items:center;gap:var(--s4)}
+.escena-img{width:min(86vw,400px);flex:none}
+.escena-img img{width:100%;height:auto;filter:drop-shadow(0 14px 18px rgba(80,25,5,.38))}
+.escena-tx{text-align:center;max-width:520px}
+.escena-tx h1{font-size:44px;line-height:1.1;font-weight:700;color:#ffd23f;margin:0 0 var(--s3);-webkit-text-stroke:8px #3b2314;paint-order:stroke fill;text-shadow:0 5px 0 #3b2314;letter-spacing:.5px}
+.escena-tx h1 .fu{color:#ff7a3d}
+.escena-tx p{color:#3b2314;font-size:19px;font-weight:600;line-height:1.5;margin:0 0 var(--s5);text-align:center;-webkit-hyphens:none;hyphens:none;text-wrap:balance}
+.boton.grande{min-height:56px;padding:0 var(--s5);font-size:19px;background:var(--rojo);color:#fff;border:3px solid #3b2314;box-shadow:0 5px 0 #7a2c0c}
+.boton.grande:hover{background:var(--rojo-osc);color:#fff}
+.boton.grande:active{transform:translateY(3px);box-shadow:0 2px 0 #7a2c0c}
+.escena-tx .nota{font-size:15px;font-weight:600;color:#3b2314;margin:var(--s4) 0 0}
+.portada .pie{border-top:0;background:var(--crema)}
+@media (min-width:900px){
+  .escena::before{background:repeating-conic-gradient(from 0deg at 72% 46%,rgba(255,244,196,.15) 0deg 5deg,rgba(255,244,196,0) 5deg 15deg)}
+  .escena{background:radial-gradient(ellipse 80% 110% at 72% 46%,#ffe27a 0%,#ffbe3a 22%,#f4891f 48%,#c9531a 76%,#9c3a12 100%)}
+  .escena-in{flex-direction:row-reverse;justify-content:space-between;gap:var(--s7);padding:var(--s7) var(--s5) 64px}
+  .escena-img{width:min(44vw,480px)}
+  .escena-tx{text-align:left;max-width:460px}
+  .escena-tx h1{font-size:68px;-webkit-text-stroke:11px #3b2314;text-shadow:0 7px 0 #3b2314}
+  .escena-tx p{text-align:left;font-size:22px}
+}
+@media (max-width:359px){.escena-tx h1{font-size:36px;-webkit-text-stroke:7px #3b2314}.escena-tx p{font-size:17px}}
+@media (min-width:900px){.portada .cab-in{max-width:1080px}}
+/* v3 · 28/12/2026 · /googleplay y /jugar usan esta misma escena: botón dentro de un párrafo y aviso de TikTok */
+.escena-tx p.cta{margin:0}
+.portada .aviso{width:calc(100% - 2*var(--s4));max-width:520px;margin:var(--s4) auto}
+.portada .aviso p{color:var(--marron);font-size:17px;line-height:1.6}
